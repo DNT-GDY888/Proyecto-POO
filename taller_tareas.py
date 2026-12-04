@@ -5,8 +5,7 @@
 # Enunciado: #4
 # ============================================
 
-# Configura aquí los últimos 2 dígitos de tu cédula:
-ULTIMOS_DOS_CEDULA = 77 # <-- Cambia este número por los últimos 2 dígitos de tu cédula
+ULTIMOS_DOS_CEDULA = 77
 PRIORIDAD_MAXIMA = (ULTIMOS_DOS_CEDULA % 5) + 1
 
 
